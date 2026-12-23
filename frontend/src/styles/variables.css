@@ -1,0 +1,162 @@
+/* PrepPilot Luminous Light Glassmorphism System (Default) + Dark Neon Option (100% Plain CSS) */
+:root,
+[data-theme="light"] {
+  --font-sans: "Inter", "Segoe UI", "Nirmala UI", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+
+  /* Pearl-Sky Aurora Gradient Canvas */
+  --bg-app: #f0f4ff;
+  --bg-canvas-gradient: linear-gradient(135deg, #eef2ff 0%, #f5f3ff 38%, #ecfeff 72%, #fdf2f8 100%);
+  --bg-grid-line: rgba(99, 102, 241, 0.045);
+
+  /* Layered Frosted Glass Surfaces */
+  --bg-surface: rgba(255, 255, 255, 0.58);
+  --bg-surface-strong: rgba(255, 255, 255, 0.78);
+  --bg-surface-solid: #ffffff;
+  --bg-surface-muted: rgba(241, 245, 255, 0.55);
+  --bg-surface-hover: rgba(255, 255, 255, 0.84);
+  --bg-sidebar: rgba(255, 255, 255, 0.62);
+  --bg-sidebar-hover: rgba(99, 102, 241, 0.1);
+  --bg-input: rgba(255, 255, 255, 0.68);
+  --sidebar-text: #1e293b;
+  --sidebar-muted: #64748b;
+  --sidebar-border: rgba(255, 255, 255, 0.82);
+
+  /* Crisp High-Contrast Typography */
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  /* Luminous Light Accents */
+  --neon-cyan: #06b6d4;
+  --neon-violet: #7c3aed;
+  --neon-magenta: #ec4899;
+  --neon-emerald: #059669;
+  --neon-amber: #d97706;
+  --neon-rose: #e11d48;
+
+  /* Semantic Brand Tokens */
+  --brand-primary: #4f46e5;
+  --brand-primary-dark: #4338ca;
+  --brand-accent: #7c3aed;
+  --brand-gradient: linear-gradient(135deg, #06b6d4 0%, #4f46e5 52%, #9333ea 100%);
+  --brand-soft: rgba(99, 102, 241, 0.12);
+  --brand-border: rgba(99, 102, 241, 0.34);
+
+  --success: #059669;
+  --success-soft: rgba(16, 185, 129, 0.13);
+  --success-border: rgba(16, 185, 129, 0.38);
+
+  --warning: #d97706;
+  --warning-soft: rgba(245, 158, 11, 0.13);
+  --warning-border: rgba(245, 158, 11, 0.4);
+
+  --danger: #e11d48;
+  --danger-soft: rgba(244, 63, 94, 0.12);
+  --danger-border: rgba(244, 63, 94, 0.38);
+
+  --info: #0284c7;
+  --info-soft: rgba(14, 165, 233, 0.12);
+  --info-border: rgba(14, 165, 233, 0.36);
+
+  /* Specular Glass Rims & Soft Tinted Shadows */
+  --border-color: rgba(255, 255, 255, 0.78);
+  --border-subtle-outline: rgba(99, 102, 241, 0.14);
+  --border-strong: rgba(99, 102, 241, 0.44);
+  --glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.92), inset 0 -1px 0 rgba(99, 102, 241, 0.06);
+  --glass-blur: blur(22px) saturate(185%);
+
+  --glow-cyan: 0 10px 28px rgba(6, 182, 212, 0.24), 0 0 0 1px rgba(6, 182, 212, 0.25);
+  --glow-violet: 0 10px 28px rgba(124, 58, 237, 0.24), 0 0 0 1px rgba(124, 58, 237, 0.25);
+  --glow-emerald: 0 8px 22px rgba(5, 150, 105, 0.22);
+  --glow-amber: 0 8px 22px rgba(217, 119, 6, 0.22);
+  --glow-rose: 0 8px 22px rgba(225, 29, 72, 0.22);
+
+  --shadow-sm: 0 8px 24px rgba(79, 70, 229, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 16px 38px rgba(79, 70, 229, 0.14), 0 4px 10px rgba(15, 23, 42, 0.05);
+  --shadow-hero: 0 20px 48px rgba(79, 70, 229, 0.26), 0 0 36px rgba(6, 182, 212, 0.18);
+
+  /* Vivid Pastel Aurora Orbs */
+  --aurora-1: rgba(56, 189, 248, 0.42);
+  --aurora-2: rgba(167, 139, 250, 0.38);
+  --aurora-3: rgba(244, 114, 182, 0.3);
+  --aurora-4: rgba(52, 211, 153, 0.24);
+
+  --radius-sm: 11px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --sidebar-width: 270px;
+}
+
+/* Optional Cyber Aurora Neon Dark Theme */
+[data-theme="dark"] {
+  --bg-app: #070914;
+  --bg-canvas-gradient: linear-gradient(135deg, #060916 0%, #0b1024 50%, #0d0920 100%);
+  --bg-grid-line: rgba(0, 245, 255, 0.035);
+
+  --bg-surface: rgba(15, 22, 44, 0.64);
+  --bg-surface-strong: rgba(17, 25, 48, 0.84);
+  --bg-surface-solid: #0f162c;
+  --bg-surface-muted: rgba(23, 33, 62, 0.62);
+  --bg-surface-hover: rgba(30, 44, 80, 0.82);
+  --bg-sidebar: rgba(8, 12, 26, 0.84);
+  --bg-sidebar-hover: rgba(0, 245, 255, 0.09);
+  --bg-input: rgba(9, 14, 30, 0.78);
+  --sidebar-text: #f1f5f9;
+  --sidebar-muted: #94a3b8;
+  --sidebar-border: rgba(148, 163, 184, 0.16);
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #070914;
+
+  --neon-cyan: #00f5ff;
+  --neon-violet: #a855f7;
+  --neon-magenta: #ec4899;
+  --neon-emerald: #10f5a0;
+  --neon-amber: #ffb020;
+  --neon-rose: #ff4d8d;
+
+  --brand-primary: #00f5ff;
+  --brand-primary-dark: #06b6d4;
+  --brand-accent: #a855f7;
+  --brand-gradient: linear-gradient(135deg, #00f5ff 0%, #6366f1 52%, #a855f7 100%);
+  --brand-soft: rgba(0, 245, 255, 0.12);
+  --brand-border: rgba(0, 245, 255, 0.36);
+
+  --success: #10f5a0;
+  --success-soft: rgba(16, 245, 160, 0.12);
+  --success-border: rgba(16, 245, 160, 0.36);
+  --warning: #ffb020;
+  --warning-soft: rgba(255, 176, 32, 0.12);
+  --warning-border: rgba(255, 176, 32, 0.36);
+  --danger: #ff4d8d;
+  --danger-soft: rgba(255, 77, 141, 0.13);
+  --danger-border: rgba(255, 77, 141, 0.4);
+  --info: #38bdf8;
+  --info-soft: rgba(56, 189, 248, 0.12);
+  --info-border: rgba(56, 189, 248, 0.36);
+
+  --border-color: rgba(148, 163, 184, 0.18);
+  --border-subtle-outline: rgba(0, 245, 255, 0.12);
+  --border-strong: rgba(0, 245, 255, 0.42);
+  --glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --glass-blur: blur(18px) saturate(160%);
+
+  --glow-cyan: 0 0 20px rgba(0, 245, 255, 0.35), 0 0 38px rgba(0, 245, 255, 0.14);
+  --glow-violet: 0 0 20px rgba(168, 85, 247, 0.38), 0 0 38px rgba(168, 85, 247, 0.16);
+  --glow-emerald: 0 0 16px rgba(16, 245, 160, 0.35);
+  --glow-amber: 0 0 16px rgba(255, 176, 32, 0.35);
+  --glow-rose: 0 0 16px rgba(255, 77, 141, 0.4);
+
+  --shadow-sm: 0 6px 18px rgba(2, 6, 23, 0.45);
+  --shadow-md: 0 12px 32px rgba(2, 6, 23, 0.62);
+  --shadow-hero: 0 18px 46px rgba(2, 6, 23, 0.72), 0 0 28px rgba(0, 245, 255, 0.14);
+
+  --aurora-1: rgba(0, 245, 255, 0.19);
+  --aurora-2: rgba(168, 85, 247, 0.21);
+  --aurora-3: rgba(236, 72, 153, 0.13);
+  --aurora-4: rgba(16, 245, 160, 0.11);
+}

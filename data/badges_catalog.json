@@ -1,0 +1,72 @@
+[
+  {
+    "badge_code": "first_resume",
+    "badge_name": "First Launch",
+    "badge_description": "Upload your first resume PDF for analysis.",
+    "badge_icon": "📄",
+    "rule": { "type": "resume_count", "gte": 1 }
+  },
+  {
+    "badge_code": "ats_master",
+    "badge_name": "ATS Optimizer",
+    "badge_description": "Achieve an ATS-style resume score of 80 or higher.",
+    "badge_icon": "🎯",
+    "rule": { "type": "max_ats_score", "gte": 80 }
+  },
+  {
+    "badge_code": "quiz_starter",
+    "badge_name": "Quiz Starter",
+    "badge_description": "Complete your first resume-based MCQ quiz.",
+    "badge_icon": "⚡",
+    "rule": { "type": "mcq_quiz_count", "gte": 1 }
+  },
+  {
+    "badge_code": "aptitude_ace",
+    "badge_name": "Aptitude Ace",
+    "badge_description": "Score 80% or higher on an adaptive aptitude test.",
+    "badge_icon": "🧠",
+    "rule": { "type": "max_aptitude_score", "gte": 80 }
+  },
+  {
+    "badge_code": "streak_3",
+    "badge_name": "Consistency Spark",
+    "badge_description": "Maintain a 3-day preparation streak.",
+    "badge_icon": "🔥",
+    "rule": { "type": "streak_days", "gte": 3 }
+  },
+  {
+    "badge_code": "streak_7",
+    "badge_name": "Unstoppable Week",
+    "badge_description": "Maintain a 7-day preparation streak.",
+    "badge_icon": "🏆",
+    "rule": { "type": "streak_days", "gte": 7 }
+  },
+  {
+    "badge_code": "interviewer_pro",
+    "badge_name": "Mock Master",
+    "badge_description": "Complete 3 AI mock interviews.",
+    "badge_icon": "🎤",
+    "rule": { "type": "interview_count", "gte": 3 }
+  },
+  {
+    "badge_code": "polyglot_chat",
+    "badge_name": "Bilingual Explorer",
+    "badge_description": "Practice using Tamil or Bilingual AI mode.",
+    "badge_icon": "🌐",
+    "rule": { "type": "used_tamil_mode", "equals": true }
+  },
+  {
+    "badge_code": "tracker_pro",
+    "badge_name": "Pipeline Builder",
+    "badge_description": "Track 5 or more job applications.",
+    "badge_icon": "📋",
+    "rule": { "type": "application_count", "gte": 5 }
+  },
+  {
+    "badge_code": "xp_1000",
+    "badge_name": "Rising Star",
+    "badge_description": "Reach 1,000 total XP.",
+    "badge_icon": "⭐",
+    "rule": { "type": "xp_total", "gte": 1000 }
+  }
+]

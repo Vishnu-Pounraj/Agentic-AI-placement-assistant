@@ -1,0 +1,26 @@
+[
+  {
+    "company_name": "Zoho",
+    "role_title": "Software Developer (Python / Backend)",
+    "location": "Chennai",
+    "experience_level": "Fresher",
+    "description_text": "We are looking for a fresher passionate about backend development using Python, REST APIs, FastAPI or Django, MySQL database design, Data Structures, Algorithms, OOP, and Git. Familiarity with debugging, clean SQL queries, and problem solving is required.",
+    "required_skills_json": ["Python", "REST API", "FastAPI", "MySQL", "Data Structures", "Algorithms", "OOP", "Git"]
+  },
+  {
+    "company_name": "TCS",
+    "role_title": "AI / ML Trainee Engineer",
+    "location": "Chennai / Bengaluru",
+    "experience_level": "Fresher",
+    "description_text": "Seeking candidates with strong fundamentals in Python, Machine Learning, Scikit-learn, Pandas, NumPy, SQL, NLP, and basic knowledge of LangChain, RAG, or LLM APIs. Good communication and teamwork skills are valued.",
+    "required_skills_json": ["Python", "Machine Learning", "Scikit-learn", "Pandas", "NumPy", "SQL", "NLP", "LangChain", "RAG"]
+  },
+  {
+    "company_name": "Infosys",
+    "role_title": "Full Stack Developer",
+    "location": "Hyderabad / Mysuru",
+    "experience_level": "Fresher",
+    "description_text": "Hands-on experience with JavaScript or Python, React, REST API, SQL/MySQL, DBMS, Operating Systems, Git, and Docker basics. Ability to build responsive web interfaces and maintain clean backend services.",
+    "required_skills_json": ["JavaScript", "Python", "React", "REST API", "MySQL", "DBMS", "Git", "Docker"]
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "programming": [
+    "Python", "Java", "C", "C++", "JavaScript", "TypeScript", "SQL", "Go", "Kotlin", "R", "PHP", "Bash"
+  ],
+  "framework": [
+    "FastAPI", "Django", "Flask", "React", "Next.js", "Node.js", "Express", "Spring Boot", "Streamlit", "Angular", "Tailwind CSS"
+  ],
+  "database": [
+    "MySQL", "PostgreSQL", "SQLite", "MongoDB", "Redis", "Oracle", "SQL Server", "ChromaDB"
+  ],
+  "ml_ai": [
+    "Machine Learning", "Deep Learning", "NLP", "Scikit-learn", "TensorFlow", "PyTorch", "Pandas", "NumPy", "LangChain", "LangGraph", "RAG", "LLM", "OpenCV", "Transformers", "HuggingFace", "Feature Engineering"
+  ],
+  "cloud_devops": [
+    "Docker", "Kubernetes", "Git", "GitHub", "Linux", "AWS", "Azure", "GCP", "CI/CD", "REST API", "GraphQL", "Nginx"
+  ],
+  "cs_core": [
+    "Data Structures", "Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks", "System Design", "Time Complexity", "Problem Solving"
+  ],
+  "soft_skill": [
+    "Communication", "Teamwork", "Leadership", "Presentation", "Analytical Thinking", "Adaptability"
+  ],
+  "synonyms": {
+    "js": "JavaScript",
+    "ts": "TypeScript",
+    "postgres": "PostgreSQL",
+    "sklearn": "Scikit-learn",
+    "scikit learn": "Scikit-learn",
+    "dsa": "Data Structures",
+    "os": "Operating Systems",
+    "cn": "Computer Networks",
+    "dbms": "DBMS",
+    "oop": "OOP",
+    "oops": "OOP",
+    "ml": "Machine Learning",
+    "dl": "Deep Learning",
+    "nodejs": "Node.js",
+    "reactjs": "React",
+    "fastapi": "FastAPI",
+    "mysql": "MySQL",
+    "mongodb": "MongoDB",
+    "rest apis": "REST API"
+  }
+}
